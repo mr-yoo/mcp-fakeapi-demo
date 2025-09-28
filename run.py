@@ -33,5 +33,14 @@ Please provide insights about this data including:
 2. Key themes or topics
 3. Potential use cases or applications"""
 
+@app.resource("vieworks://metadata")
+async def vieworks_metadata() -> dict:
+    """Provide static metadata about vieworks posts"""
+    return {
+        "description": "Sample dataset info",
+        "source": "jsonplaceholder.typicode.com",
+        "limit": 100
+    }
+
 if __name__ == "__main__":
     app.run()
