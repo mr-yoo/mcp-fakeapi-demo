@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vieworks-data-server": {
+      "command": "python",
+      "args": ["/workspaces/codespaces-blank/run.py"],
+      "env": {
+        "PYTHONPATH": "/workspaces/codespaces-blank"
+      }
+    }
+  }
+}
